@@ -21,6 +21,12 @@ Transactions can be added to the pool only through API (public and peer).
 
 **Note** There is an *invalid* queue that works as a filter to avoid process same invalid transaction multiple times. This queue only store transactions id and is reset by a job worker.
 
+## Functionality
+* Verify transaction.
+* Process transaction.
+* Checks that final balance is always positive.
+* Allows only one user transaction per transaction type signature, delegate and multi.
+
 ## Use Cases
 
 ### Add transactions from Public
