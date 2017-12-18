@@ -8,7 +8,7 @@ In memory pool lists are:
 
 Transactions can be added to the pool only through API (public and private).
 
-[[transaction-pool-queues.png]]
+[[images/wiki/pool/transaction-pool-queues.png]]
 
 ## Use Cases
 
