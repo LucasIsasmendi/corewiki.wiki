@@ -1,5 +1,5 @@
-# Introduction
+## Introduction
 
-# Use Cases
+## Use Cases
 
-# Components
+## Components
