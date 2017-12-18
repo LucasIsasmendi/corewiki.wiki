@@ -6,9 +6,9 @@ In memory pool lists are:
 * **verified pending**: when transaction is multisign and pending signatures or timestamp is in future.
 * **verified ready**: block creation will include these transactions.
 
-The way transactions can be added to the pool are:
-* API
-* Block
+Transactions can be added to the pool only through API (public and private).
+
+[[transaction-pool-queues.png]]
 
 ## Use Cases
 
