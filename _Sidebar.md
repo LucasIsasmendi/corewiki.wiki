@@ -1,4 +1,4 @@
 Transaction Pool
-- Introduction
-- Components
-- Use cases
+* Introduction
+* Components
+* Use cases
