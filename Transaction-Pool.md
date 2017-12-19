@@ -58,9 +58,11 @@ Jobs are schedule based on config parameters.
 
 ### Add transactions from Public
 
-[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transactions-from-public.png]]
+[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-public.png]]
 
 ### Add transactions from Peer
+
+[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-peer.png]]
 
 ### Normal process
 
