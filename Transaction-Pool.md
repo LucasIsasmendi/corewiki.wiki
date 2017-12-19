@@ -56,11 +56,11 @@ Jobs are schedule based on config parameters.
 
 ## Use Cases
 
-### Add transactions from Public
+### Add transaction from Public
 
 [[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-public.png]]
 
-### Add transactions from Peer
+### Add transaction from Peer
 
 [[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-peer.png]]
 
