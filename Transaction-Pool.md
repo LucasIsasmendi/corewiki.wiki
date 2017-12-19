@@ -54,21 +54,29 @@ Jobs are schedule based on config parameters.
   - processPool
   - checkBalance
 
+**Description TBD**
+
 ## Use Cases
 
 ### Add transaction from Public
+
+**Description TBD**
 
 [[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-public.png]]
 
 ### Add transaction from Peer
 
+**Description TBD**
+
 [[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transaction-from-peer.png]]
 
 ### Normal process
 
+**Description TBD**
+
 ### Forging a Block
 
-## Methods
+**Description TBD**
 
-### Transaction Pool Class
+## Transaction Pool Class
  
