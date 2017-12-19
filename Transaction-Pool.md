@@ -36,10 +36,29 @@ Jobs are schedule based on config parameters.
 * `transactionPoolNextInvalidTransactionsReset`: runs `resetInvalidTransactions` every  transactions.pool.expiryInterval, which clears invalid queue.
 
 ### Methods
+* **Add**:
+  - addFromPublic
+  - addFromPeer
+  - addReady
+* **Delete**:
+  - delete
+  - sanitizeTransactions
+  - resetInvalidTransactions
+  - expireTransactions
+* **Query**:
+  - getUsage
+  - get
+  - getAll
+  - getReady
+* **Process**:
+  - processPool
+  - checkBalance
 
 ## Use Cases
 
 ### Add transactions from Public
+
+[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/add-transactions-from-public.png]]
 
 ### Add transactions from Peer
 
