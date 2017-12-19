@@ -80,5 +80,7 @@ Jobs are schedule based on config parameters.
 
 **Description TBD**
 
+[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/forging-block.png]]
+
 ## Transaction Pool Class
  
