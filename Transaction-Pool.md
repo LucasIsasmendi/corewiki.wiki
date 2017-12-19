@@ -74,6 +74,8 @@ Jobs are schedule based on config parameters.
 
 **Description TBD**
 
+[[https://github.com/LucasIsasmendi/corewiki/blob/master/images/wiki/pool/normal-process.png]]
+
 ### Forging a Block
 
 **Description TBD**
