@@ -8,8 +8,15 @@ Setup jobs to expire and process transactions.
 
 Is responsible to broadcast transactions to other peers.
 
+## Functionality
+* Verify transaction.
+* Process transaction.
+* Checks that final balance is always positive.
+* Allows only one user transaction per transaction type signature, delegate and multi.
+
 ## Components
 
+### Queues
 The queues that compound the transaction pool process flow are:
 * **unverified**: entry point for transactions
 * **verified pending**: when transaction is multisign and pending signatures or timestamp is in future.
@@ -21,11 +28,10 @@ Transactions can be added to the pool only through API (public and peer).
 
 **Note** There is an *invalid* queue that works as a filter to avoid process same invalid transaction multiple times. This queue only store transactions id and is reset by a job worker.
 
-## Functionality
-* Verify transaction.
-* Process transaction.
-* Checks that final balance is always positive.
-* Allows only one user transaction per transaction type signature, delegate and multi.
+### Jobs
+Jobs are schedule based on config parameters.
+* `transactionPoolNextProcess`: runs `processPool` every transactions.pool.processInterval period, which discard or moves transactions from unverified to pending or ready queues and broadcast only the ones with the valid flag. 
+* `transactionPoolNextExpiryTransactions`: runs `expireTransactions` every transactions.pool.expiryInterval period, which discard all transactions from unverified, verified pending and verified ready. Transaction time out is based on transaction type.
 
 ## Use Cases
 
