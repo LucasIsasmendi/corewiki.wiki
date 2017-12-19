@@ -8,7 +8,8 @@ Setup jobs to expire and process transactions.
 
 Is responsible to broadcast transactions to other peers.
 
-## Functionality
+## Main Functionalities
+
 * Verify transaction.
 * Process transaction.
 * Checks that final balance is always positive.
@@ -32,6 +33,7 @@ Transactions can be added to the pool only through API (public and peer).
 Jobs are schedule based on config parameters.
 * `transactionPoolNextProcess`: runs `processPool` every transactions.pool.processInterval period, which discard or moves transactions from unverified to pending or ready queues and broadcast only the ones with the valid flag. 
 * `transactionPoolNextExpiryTransactions`: runs `expireTransactions` every transactions.pool.expiryInterval period, which discard all transactions from unverified, verified pending and verified ready. Transaction time out is based on transaction type.
+* `transactionPoolNextInvalidTransactionsReset`: runs `resetInvalidTransactions` every  transactions.pool.expiryInterval, which clears invalid queue.
 
 ## Use Cases
 
