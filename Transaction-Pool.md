@@ -35,6 +35,8 @@ Jobs are schedule based on config parameters.
 * `transactionPoolNextExpiryTransactions`: runs `expireTransactions` every transactions.pool.expiryInterval period, which discard all transactions from unverified, verified pending and verified ready. Transaction time out is based on transaction type.
 * `transactionPoolNextInvalidTransactionsReset`: runs `resetInvalidTransactions` every  transactions.pool.expiryInterval, which clears invalid queue.
 
+### Methods
+
 ## Use Cases
 
 ### Add transactions from Public
